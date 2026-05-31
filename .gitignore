@@ -1,0 +1,58 @@
+# ══════════════════════════════════
+# .gitignore — PDF Summarizer AI
+# ══════════════════════════════════
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyc
+
+# ── Environnements virtuels ──
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ── Variables d'environnement ──
+.env
+.env.local
+.env.production
+
+# ── Dossier uploads (fichiers temporaires) ──
+uploads/*.pdf
+uploads/*.txt
+uploads/
+
+# ── Modèles HuggingFace (téléchargés localement) ──
+.cache/
+huggingface/
+models/
+
+# ── IDEs ──
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ──
+*.log
+logs/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Tests ──
+.pytest_cache/
+htmlcov/
+.coverage

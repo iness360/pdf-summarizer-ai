@@ -1,0 +1,20 @@
+# requirements.txt — PDF Summarizer AI
+# Installez toutes les dépendances avec : pip install -r requirements.txt
+
+# ── Framework Web ──
+flask==3.0.3
+werkzeug==3.0.3
+
+# ── Extraction PDF ──
+pymupdf==1.24.5          # fitz — extraction de texte page par page
+
+# ── IA / NLP — HuggingFace ──
+transformers==4.42.4     # Pipeline de summarization BART
+torch==2.3.1             # Backend PyTorch (CPU par défaut)
+sentencepiece==0.2.0     # Tokenizer requis par certains modèles
+accelerate==0.31.0       # Optimisation inférence (optionnel)
+
+# ── Utilitaires ──
+python-dotenv==1.0.1     # Variables d'environnement (optionnel)
+reportlab==4.1.0         # Génération du rapport PDF
+
